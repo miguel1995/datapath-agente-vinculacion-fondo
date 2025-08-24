@@ -1,0 +1,17 @@
+{
+	"Version": "2012-10-17",
+	"Statement": [
+		{
+			"Sid": "AllowRecognizeTextOnSpecificAlias",
+			"Effect": "Allow",
+			"Action": "lex:RecognizeText",
+			"Resource": "arn:aws:lex:us-east-1:244822572689:bot-alias/6S5LKBJAKV/WOENF5YYCE"
+		},
+		{
+			"Sid": "AllowPollyTTS",
+			"Effect": "Allow",
+			"Action": "polly:SynthesizeSpeech",
+			"Resource": "*"
+		}
+	]
+}
